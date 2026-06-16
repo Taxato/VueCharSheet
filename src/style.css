@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Crimson+Pro:ital,wght@0,200..900;1,200..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+	--font-sans: "Crimson Pro", serif;
+	--font-cinzel: "Cinzel", serif;
+	--color-header: #58180d;
+}
+
+:root {
+	--HB_Color_Background: #eee5ce;
+	--HB_Color_Accent: #e0e5c1;
+	--HB_Color_HeaderUnderline: #c0ad6a;
+	--HB_Color_HorizontalRule: #9c2b1b;
+	--HB_Color_HeaderText: #58180d;
+	--HB_Color_MonsterStatBackground: #f2e5b5;
+	--HB_Color_CaptionText: #766649;
+	--HB_Color_WatercolorStain: #bbad82;
+	--HB_Color_Footnotes: #c9ad6a;
+}
+
+@layer components {
+	.header {
+		font-family: "Cinzel", serif;
+		font-weight: 700;
+		color: var(--HB_Color_HeaderText);
+		position: relative;
+
+		&::after {
+			content: "";
+			position: absolute;
+			bottom: 2px;
+			width: 100%;
+			height: 2px;
+			background-color: var(--HB_Color_HeaderUnderline);
+
+			display: block;
+		}
+	}
+}
+
+.border {
+	@apply border-stone-500;
+}
